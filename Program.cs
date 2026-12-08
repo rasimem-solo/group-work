@@ -183,3 +183,38 @@
 
 //Console.WriteLine("The smallest number is: " + max);
 #endregion
+
+#region Task1
+//int[] arr = { 5, 4, 6 };
+
+//for (int i = 0; i < arr.Length; i++)
+//{
+//  int f = 1;
+//  for (int j = 2; j <= arr[i]; j++)
+//{
+//      f *= j;
+//}
+//arr[i] = f;
+//}
+//for (int i = 0; i < arr.Length; i++)
+//{
+//    Console.WriteLine(arr[i] + " ");
+//}
+#endregion
+
+#region Task2
+int[] arr = { 8, 9, 56, 4, 785, 45 };
+int max = arr[0];
+for (int i = 1; i < arr.Length; i++)
+{
+    if (arr[i] > max)
+    {
+        max = arr[i];
+    }
+}
+Console.WriteLine("Max element: " + max);
+#endregion
+
+#region Task3
+
+#endregion
